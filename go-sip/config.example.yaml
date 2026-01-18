@@ -1,0 +1,40 @@
+# SIP 服务器配置示例
+
+# SIP 配置
+sip:
+  address: "0.0.0.0"
+  port: 5060
+  domain: "localhost"
+  username: "server"
+
+# AI 配置
+ai:
+  enabled: true
+  provider: "qwen"  # 可选: qwen, openai, claude, gemini
+  
+  # 阿里云千问配置
+  qwen:
+    api_key: "your-qwen-api-key-here"
+    model: "qwen-turbo"  # 可选: qwen-turbo, qwen-plus, qwen-max
+    base_url: "https://dashscope.aliyuncs.com/api/v1"
+  
+  # OpenAI 配置（未来支持）
+  # openai:
+  #   api_key: "your-openai-api-key"
+  #   model: "gpt-3.5-turbo"
+  #   base_url: "https://api.openai.com/v1"
+  
+  # Claude 配置（未来支持）
+  # claude:
+  #   api_key: "your-claude-api-key"
+  #   model: "claude-3-sonnet"
+
+# 音频配置
+audio:
+  music_file: "static/music/music.wav"
+  recordings_dir: "recordings"
+  
+# RTP 配置
+rtp:
+  port_start: 10000
+  port_end: 20000
